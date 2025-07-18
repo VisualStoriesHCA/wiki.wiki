@@ -1,4 +1,4 @@
-# Stories creation
+## Stories creation
 Click "Create new Story" button in the top-left corner. Now use your prefered way of stories generation.
 
 ## Creating story from text
