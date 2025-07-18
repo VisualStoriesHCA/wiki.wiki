@@ -8,13 +8,13 @@
 
 Use the navigation panel on the left to browse key topics:
 
-1. **[Installation](#installation)**  
+1. **[Installation](https://github.com/VisualStoriesHCA/wiki/wiki/Installation)**  
    Get started by setting up Sketchtale on your device or accessing it via web.
 
-2. **[Account](#account)**  
+2. **[Account](https://github.com/VisualStoriesHCA/wiki/wiki/Account)**  
    Learn how to register, log in, manage your profile, and configure your settings.
 
-3. **[Stories Management](#stories-management)**  
+3. **[Stories Management](https://github.com/VisualStoriesHCA/wiki/wiki/Stories-management)**  
    Everything you need to know about creating, editing, and deleting your stories, whether from text, sketches, or uploaded images.
 
 ---
