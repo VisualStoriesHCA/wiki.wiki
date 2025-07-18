@@ -34,4 +34,4 @@ After completing the image or text generation process you can modify your story 
 
 ## Stories deletion
 You can delete your story anytime with pressing a cross button in top-right corner of the corresponding story tab.
-![image](https://hackmd.io/_uploads/S1827x_Uxx.png)
+<img width="376" height="76" alt="image" src="https://github.com/user-attachments/assets/4763373e-95eb-4ad2-80c6-a009aa02c203" />
