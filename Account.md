@@ -1,11 +1,12 @@
-# Account
 ## Login
 Use your username to sign in into your account. If you don't have an account, use Register button to create one.
-![image](https://hackmd.io/_uploads/BkXimTDIle.png)
+<img width="623" height="447" alt="image" src="https://github.com/user-attachments/assets/ebc9399d-dd51-4b4f-8b86-84db3dc6860f" />
+
 
 ## Account creation
 Fill in your Username and Full name. Press the button "Create account".
-![image_2025-07-18_145021714](https://hackmd.io/_uploads/SyUGXTw8xe.png)
+<img width="629" height="554" alt="image" src="https://github.com/user-attachments/assets/204e2fc0-2211-47af-92eb-f1e529adaa87" />
+
 
 ## Account submenu
 After loggin in, in the top=right corner you can see a button with your profile picture. Clicking on it will enable account submenu with account-related functions:
