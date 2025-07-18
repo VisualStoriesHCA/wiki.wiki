@@ -23,6 +23,7 @@ Alternatively you can upload existing photo from your device and create story ou
 
 ## Story creation parameters
 The grinding gear icon in the top-right corner of Image Canvas window contains some additional parameters to help you tune your images.
+
 <img width="332" height="377" alt="image" src="https://github.com/user-attachments/assets/d110f6d4-b8ff-415c-b436-c3ee08f1d6ca" />
 
 
