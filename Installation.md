@@ -1,65 +1,82 @@
-## HCA Backend
+# 🧠 HCA Backend
 
-### Prerequisites
+## ✅ Prerequisites
 
-To use the `gpt-image-1` model in this project, ensure you have:
+To use the `gpt-image-1` model in this project, make sure you have the following ready:
 
-1. **A valid OpenAI API key**  
-    - Your OpenAI profile must be verified.  
-    - Visit [OpenAI Organization Settings](https://platform.openai.com/settings/organization/general) and check the "Verifications" section for a "Verified" status.
+1. 🔑 **A valid OpenAI API key**  
+   - Your OpenAI profile **must be verified**.  
+   - Check your status here 👉 [OpenAI Organization Settings](https://platform.openai.com/settings/organization/general)
 
-2. **Sufficient account balance**  
-    - Make sure your balance covers usage of the `gpt-image-1` model.
+2. 💰 **Sufficient account balance**  
+   - Ensure you have enough balance to use the `gpt-image-1` model.
 
-3. **Export your API token**  
-    - Obtain your token from [OpenAI API Keys](https://platform.openai.com/settings/organization/api-keys).
-    - Export the token as an environment variable before running the backend:
+3. 🌐 **Export your API token**  
+   - Get your key from [OpenAI API Keys](https://platform.openai.com/settings/organization/api-keys)  
+   - Export the token to your environment:
 
-      ```bash
-      export OPENAI_API_TOKEN="your_token_here"
-      ```
+   ```bash
+   export OPENAI_API_TOKEN="your_token_here"
+   ```
 
-**Note:** The backend will not work without a verified profile and a valid API token.
+> ⚠️ **Note:** The backend won’t work without a verified profile **and** a valid API token!
 
-### Linux/MacOs
-Only use sudo if nothing else works!!
+---
 
-```
+## 🐧 Linux / 🍎 macOS
+
+> 🛑 Only use `sudo` if absolutely necessary!
+
+```bash
 sudo docker build -t backend .
 export OPENAI_API_TOKEN="my_token"
-sudo docker  run -it -p 8080:8080 -e OPENAI_API_TOKEN=$OPENAI_API_TOKEN -v ./app:/app/app -v  ./data:/app/data -v ./images:/etc/images -v ./logs:/etc/logs -v ./audio:/etc/audio backend
+sudo docker run -it -p 8080:8080 -e OPENAI_API_TOKEN=$OPENAI_API_TOKEN \
+-v ./app:/app/app -v ./data:/app/data -v ./images:/etc/images \
+-v ./logs:/etc/logs -v ./audio:/etc/audio backend
 ```
 
-### Windows
-```
+---
+
+## 🪟 Windows
+
+```cmd
 docker build -t backend .
 set OPENAI_API_TOKEN="my_token"
-docker  run -it -p 8080:8080 -e OPENAI_API_TOKEN=%OPENAI_API_TOKEN% -v ./app:/app/app -v  ./data:/app/data -v ./images:/etc/images -v ./logs:/etc/logs -v ./audio:/etc/audio backend
+docker run -it -p 8080:8080 -e OPENAI_API_TOKEN=%OPENAI_API_TOKEN% ^
+-v ./app:/app/app -v ./data:/app/data -v ./images:/etc/images ^
+-v ./logs:/etc/logs -v ./audio:/etc/audio backend
 ```
 
-### WSL
-If you're using **WSL (Windows Subsystem for Linux)** on Windows, make sure to install the **Docker Desktop** application toprovide the Docker Engine and necessary integrations.
+---
 
-> 🔗 **Download Docker Desktop**: [https://www.docker.com/products/docker-desktop](https://www.docker.com/products/docker-desktop)
+## 🐧 Windows Subsystem for Linux (WSL)
 
-# HCA Frontend
+If you're using **WSL**, make sure to install **Docker Desktop** to enable Docker Engine support and integrations.
 
-Frontend for the most amazing HCA Project to date.
+> 🔗 [Download Docker Desktop](https://www.docker.com/products/docker-desktop)
 
-## Tech Stack
+---
 
-- **Framework**: React with TypeScript
-- **Styling**: TailwindCSS with Radix UI components
-- **Package Manager**: Bun (recommended) / npm
-- **API Client**: OpenAPI generated client
+# 🎨 HCA Frontend
 
-## Prerequisites
+Frontend for the most amazing HCA Project to date 🚀
 
-- **Node.js** 18+ 
-- **Bun** (recommended) or npm
-- **Chrome** browser (recommended)
+## 🧰 Tech Stack
 
-### Installing Bun
+- ⚛️ **Framework**: React + TypeScript  
+- 🎨 **Styling**: TailwindCSS + Radix UI  
+- 📦 **Package Manager**: Bun (recommended) / npm  
+- 🔌 **API Client**: OpenAPI-generated client
+
+---
+
+## 🛠️ Prerequisites
+
+- 📦 Node.js `18+`  
+- 🍞 Bun (recommended) or npm  
+- 🌐 Chrome browser (recommended)
+
+### 🍞 Installing Bun
 
 ```bash
 # macOS/Linux
@@ -69,9 +86,11 @@ curl -fsSL https://bun.sh/install | bash
 powershell -c "irm bun.sh/install.ps1 | iex"
 ```
 
-## Getting Started
+---
 
-### 1. Install Dependencies
+## 🚀 Getting Started
+
+### 1️⃣ Install Dependencies
 
 **Using Bun (recommended):**
 ```bash
@@ -83,7 +102,9 @@ bun install
 npm install
 ```
 
-### 2. Start Development Server
+---
+
+### 2️⃣ Start Development Server
 
 **Using Bun:**
 ```bash
@@ -95,75 +116,83 @@ bun dev
 npm run dev
 ```
 
-The application will be available at `http://localhost:3000`
+🌍 App will be running at `http://localhost:3000`
 
-## API Integration
+---
 
-This project uses an OpenAPI generated client to communicate with the backend server.
+## 🔌 API Integration
 
-### Prerequisites
-- Backend server running on `http://localhost:8080`
+This project uses an **OpenAPI-generated client** to communicate with the backend.
 
-### Generating API Client
+### ✅ Prerequisite
+Backend must be running on `http://localhost:8080`
 
-When the backend is running, generate the API client:
+### 🔄 Generating API Client
 
 ```bash
-# Generate the OpenAPI specification
+# Generate OpenAPI spec
 bash gen_yaml.bash
 
-# Generate the TypeScript client
+# Generate TypeScript client
 bun x openapi --input api-spec.yaml --output ./src/lib/api
 ```
 
-**With npm:**
+**Using npm:**
 ```bash
-# Generate the OpenAPI specification
 bash gen_yaml.bash
-
-# Generate the TypeScript client  
 npx openapi --input api-spec.yaml --output ./src/lib/api
 ```
 
-The generated client will be available in `./src/lib/api` and can be imported throughout the application.
+📁 Generated client is located in `./src/lib/api`
 
-## Development
+---
 
-### Available Scripts
+## 🧪 Development
+
+### ⚙️ Available Scripts
 
 **Using Bun:**
-- `bun dev` - Start development server
-- `bun build` - Build for production
-- `bun preview` - Preview production build locally
+- `bun dev` – Start dev server  
+- `bun build` – Build for production  
+- `bun preview` – Preview production build locally  
 
 **Using npm:**
-- `npm run dev` - Start development server
-- `npm run build` - Build for production
-- `npm run preview` - Preview production build locally
+- `npm run dev`  
+- `npm run build`  
+- `npm run preview`  
 
-### Development Setup
+---
 
-1. Ensure backend is running on port 8080
-2. Frontend runs on port 3000
-3. Use Chrome browser for optimal experience
-4. Regenerate API client when backend schema changes
+### 🔧 Dev Setup Tips
 
-## Project Structure
+1. ✅ Backend on port `8080`  
+2. 🌐 Frontend on port `3000`  
+3. 🧪 Use Chrome for best compatibility  
+4. 🔄 Regenerate API client when backend schema changes
+
+---
+
+## 🗂️ Project Structure
 
 ```
 src/
 ├── lib/
 │   └── api/          # Generated OpenAPI client
-├── components/       # React components (subdirectory /ui contains radix ui components)
-├── pages/           # Application pages
-└── styles/          # TailwindCSS styles
+├── components/       # React components
+│   └── ui/           # Radix UI primitives
+├── pages/            # App routes/pages
+└── styles/           # TailwindCSS styles
 ```
 
-## UI Components
+---
 
-This project primarily uses Radix UI components styled with TailwindCSS. When building new components, prefer Radix UI primitives over custom Tailwind implementations for accessibility and consistency.
+## 🧩 UI Components
 
-## Browser Support
+This project heavily uses **Radix UI** for accessibility and consistency.  
+✨ Prefer Radix over custom Tailwind components where possible.
 
-Chrome is the recommended browser for development and optimal user experience.
+---
 
+## 🌐 Browser Support
+
+🔍 **Chrome** is the recommended browser for development and best user experience.
