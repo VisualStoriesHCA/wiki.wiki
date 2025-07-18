@@ -11,7 +11,8 @@ Click the image button to create a sketch for your story or Audio button to crea
 ## Creating story from sketch
 Story can also be generated from image.
 ### Drawing on your own
-<img width="1919" height="1040" alt="image" src="https://github.com/user-attachments/assets/a67a0691-1508-47cc-b5a7-8ed912d588e5" />
+<img width="961" height="521" alt="image" src="https://github.com/user-attachments/assets/63c443c0-b3f3-4d6c-b78e-05de72843257" />
+
 
 Use predifined colors to draw your sketch or open color palette with corresponding buttons to configure your own colors. Thickness parameter defines how broad lines you will draw. Arrows on the right side allows to undo and redo your actions. Press the story button to generate a story according to your image.
 ### Uploading image
