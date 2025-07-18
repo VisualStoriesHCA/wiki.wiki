@@ -4,7 +4,8 @@ Click "Create new Story" button in the top-left corner. Now use your prefered wa
 ## Creating story from text
 Type your story in the Story Editor window. 
 Click the image button to create a sketch for your story or Audio button to create an audio recording of the story being read.
-<img width="1117" height="605" alt="image" src="https://github.com/user-attachments/assets/aa494a21-544e-439e-b423-c5b277985df9" />
+<img width="868" height="471" alt="image" src="https://github.com/user-attachments/assets/c5f8b141-84b6-462c-8fae-498c8c611e1c" />
+
 
 
 
