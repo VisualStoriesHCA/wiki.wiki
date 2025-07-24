@@ -1,5 +1,4 @@
 # 🧠 HCA Backend
-
 ## ✅ Prerequisites
 
 To use the `gpt-image-1` model in this project, make sure you have the following ready:
@@ -17,6 +16,10 @@ To use the `gpt-image-1` model in this project, make sure you have the following
 
    ```bash
    export OPENAI_API_TOKEN="your_token_here"
+   ```
+4. 📥 Clone the Backend [repo](https://github.com/VisualStoriesHCA/HCABackend)
+   ```bash
+   git clone git@github.com:VisualStoriesHCA/HCABackend.git
    ```
 
 > ⚠️ **Note:** The backend won’t work without a verified profile **and** a valid API token!
@@ -60,6 +63,11 @@ If you're using **WSL**, make sure to install **Docker Desktop** to enable Docke
 # 🎨 HCA Frontend
 
 Frontend for the most amazing HCA Project to date 🚀
+
+## 📥 Clone the Frontend [repo](https://github.com/VisualStoriesHCA/HCAFrontend)
+   ```bash
+   git clone git@github.com:VisualStoriesHCA/HCAFrontend.git
+   ```
 
 ## 🧰 Tech Stack
 
